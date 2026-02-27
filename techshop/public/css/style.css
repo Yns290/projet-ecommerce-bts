@@ -1,0 +1,81 @@
+/* ============================================
+   TechShop - Styles personnalisés
+   ============================================ */
+
+/* --- Général --- */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* --- Cartes produits --- */
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.product-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    background-color: #f8f9fa;
+}
+
+/* --- Hero section accueil --- */
+.hero-section {
+    background: linear-gradient(135deg, #2c3e50 0%, #18bc9c 100%);
+    color: white;
+    padding: 80px 0;
+}
+
+/* --- Badge prix --- */
+.price-tag {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #18bc9c;
+}
+
+/* --- Image fiche produit --- */
+.product-detail-img {
+    max-height: 400px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+/* --- Panier --- */
+.cart-table img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.quantity-input {
+    width: 70px;
+    text-align: center;
+}
+
+/* --- Admin sidebar active --- */
+.admin-sidebar .list-group-item.active {
+    background-color: #2c3e50;
+    border-color: #2c3e50;
+}
+
+/* --- Image placeholder --- */
+.img-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ecf0f1;
+    color: #95a5a6;
+    font-size: 3rem;
+}
